@@ -1,0 +1,108 @@
+body {
+
+  margin: 0;
+
+  padding: 0;
+
+  background: pink;
+
+  font-family: Arial, sans-serif;
+
+  display:flex;
+  flex-direction: row;
+
+  justify-content: center;
+
+  align-items: center;
+
+  height: 100vh;
+
+}
+
+.container {
+
+  background:goldenrod;
+
+  width: 400px;
+
+  padding: 30px;
+
+  border-radius: 10px;
+
+  text-align: center;
+
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+
+}
+
+h1 {
+
+  color: #333;
+
+}
+
+input {
+
+  width: 80%;
+
+  padding: 10px;
+
+  margin-top: 20px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+
+}
+
+button {
+
+  margin-top: 20px;
+
+  padding: 10px 20px;
+
+  border: none;
+
+  background: skyblue;
+
+  color: black;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+}
+
+button:hover {
+
+  background: #0056b3;
+
+}
+
+.result {
+
+  margin-top: 30px;
+
+}
+
+#englishWord {
+
+  color: #333;
+
+}
+
+#hindiWord {
+
+  color: green;
+
+}
+.logo{ position: absolute;
+  top: 40px;
+  width: 320px;
+  
+  font-family: 'Poppins', sans-serif;
+  color: #6C63FF;
+  text-align: center;
+  font-size: 60px;
+  
+}
